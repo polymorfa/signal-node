@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
+
 use prost::Message;
 use signal_node::proto::{self, frame::Body, service_request::Op};
 

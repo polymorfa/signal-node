@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
+
 use signal_node::store::{PostgresStore, SqliteStore};
 use wacore::store::traits::SignalStore;
 use wacore_recordstore::{LeaseStore, Namespace, RecordStore, WriteOp, is_fence_lost};

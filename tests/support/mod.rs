@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
+
 #![allow(dead_code)]
 
 /// Build a generated protobuf message, whose structs are `#[non_exhaustive]`

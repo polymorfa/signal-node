@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Buffered receive: idempotent redelivery, atomic commits, sender keys and
 //! the app-state key share gate, with real padded WhatsApp messages.

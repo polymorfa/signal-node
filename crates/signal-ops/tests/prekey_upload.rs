@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Public upload retries recover from the sealed store, not process memory.
 use async_trait::async_trait;

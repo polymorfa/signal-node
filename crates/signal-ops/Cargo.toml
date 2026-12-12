@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version.workspace = true
 license = "MIT"
+authors = ["Polymorfa (Softium Sarl)"]
 repository = "https://github.com/polymorfa/signal-node"
 description = "Signal operations for a WhatsApp linked device whose keys live outside the client"
 publish = false

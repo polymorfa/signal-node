@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 use crate::record::{Fence, Namespace, RecordExists, RecordStore, WriteOp};
 use crate::seal::{SealError, Sealer};
