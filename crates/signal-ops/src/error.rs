@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 use wacore::libsignal::protocol::SignalProtocolError;
 use wacore::store::error::StoreError;

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
+
 //! Durable upload recovery through the actual serialized WebSocket boundary.
 #[macro_use]
 mod support;

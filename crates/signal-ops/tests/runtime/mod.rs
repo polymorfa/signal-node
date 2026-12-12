@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! A runtime for tests driven by `block_on`: blocking work runs inline.
 

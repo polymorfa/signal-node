@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Helpers shared by the integration tests.
 #![allow(dead_code)]

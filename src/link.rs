@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! The WebSocket link to Polymorfa.
 //!

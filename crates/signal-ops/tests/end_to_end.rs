@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Two linked devices talking through real Signal sessions, each keeping its
 //! state in a sealed, fenced record store.

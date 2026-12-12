@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! A prekey message starts a session, so its sender is verified like a
 //! fetched bundle; pins follow a PN-to-LID migration; own JIDs are checked.

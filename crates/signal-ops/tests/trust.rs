@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Peer prekey bundles must be bound to the peer account before a session is
 //! built from them, whether they come from a send's fetch, a retry receipt

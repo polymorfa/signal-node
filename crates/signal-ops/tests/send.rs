@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Outbound: the service builds the stanza, the client only resolves devices
 //! and bundles, and the recipient decrypts what was built.

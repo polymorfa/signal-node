@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Copyright (C) 2026 Polymorfa (Softium Sarl)
 
 //! Signal operations for a WhatsApp linked device whose private keys live
 //! outside the WhatsApp client.
